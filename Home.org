@@ -1,7 +1,7 @@
-* Milosophical Me 
+** Milosophical Me 
 
 This wiki has some notes about the site [[http://milosophical.me][milosophical.me]], plans and ideas.
 
 Also learning about Github's wiki and other dev tools.
 
-The site is hosted on Github Pages, and this repo is how it is deployed.  You may view it via my domain name, or by going to the raw github URL http://sinewalker.github.io, which will redirect because of the CNAME file.
+The site is hosted on [[https://pages.github.com/][Github Pages]], and this repo is how it is deployed.  You may view it via my domain name, or by going to the raw github URL [[http://sinewalker.github.io][sinewalker.github.io]], which will redirect because of the CNAME file.
