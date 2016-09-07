@@ -1,0 +1,133 @@
+
+* non-technical blog details
+[2015-02-03 Tue 21:14] 
+I want to actually make a proper go of this new site -- it will serve
+to get things off my chest and out of my head, for sure, but it will
+also be insurance against losing my job in the future. Not that I am
+expecting to leave my new job any time soon, but I honestly thought I
+was set for life at HP, and then things changed on me. I don't want to
+feel so helpless in the future. 
+
+So, I'm putting thought into what it is that I want to blog about. At
+first I thought just general blogging on what interests me, but I am
+told on a couple of fronts now that if I want my blog to get some
+attention and actually be useful to my career and not just my person,
+I need to have a blogging theme -- something that readers can identify
+what the heck I am about.
+
+** Theme ideas
+
+Selecting a theme, brainstorming about the theme for my blog.
+
+ - If you can pick some kind of specialization, that is the easiest
+   way to pick a theme for your blog. Be the Android ListView guy or
+   gal. Be the ASP.NET MVC expert or the Java Spring MVC guru.
+   (Specialize even further than that if you can.)
+
+ - You can also go another route and base the theme of your blog on a
+   unique perspective or concept.
+
+ - For example: you could be the stand-up comedian of software
+   development or the “cranky programmer.”
+
+There are a lot of ways you can go with this—so don’t be afraid to be creative.
+
+Just make sure you pick something.
+
+The easiest thing to do for now will be to pick a specialty of some
+sort—perhaps something you are already very familiar with.
+
+Here are some ideas to help you select a theme:
+
+ - Some specialization you already have
+
+ - Some specialization you’d like to have and can document the process
+   of learning
+
+ - An intersection of two things, for example my podcast, Get Up and
+   CODE is an intersection of software development and fitness. My
+   Entreprogrammers podcast is an intersection of programming and
+   entrepreneurship.
+
+ - A unique perspective you bring on a wider topic
+
+ - A funny or entertaining twist on software development in general
+
+ - A curator of other posts and news about a topic or topic area (i
+   don't actually like this one -- I've read a few blogs that curate
+   other blogs and I get annoyed by them. I'd like to be known for my
+   own thoughts)
+
+
+*** Ten ideas
+
+these are theme ideas, not title ideas
+
+   Tao of sysadmin
+
+   Zen and the art of web administration
+
+   Technical toolsmithery
+
+   software craftmanship
+
+   chronicaling my deeper learning of web administration
+
+     - html/css/js/php
+     - network protocols
+     - linux (RHEL)
+     - tools (firefox,emacs,scripting languages, puppet, redis, memcache)
+     - products (matrix,funnelback,sugar?)
+     - methods (more agile CM, IM, problem management)
+
+   I think I should keep Zen/Tao out of it.  I'm not a Bhudist, I'm
+   anti-religious.  Confucianism may inform some of my philosophy
+   (through matrial arts) but so does Stoicism, and neither should
+   have a central theme in my online logging.
+
+ 
+** Blog post ideas
+*** Tutorials and how-to’s
+
+*** Book and product reviews
+ - Book: Beautiful code
+ - Book: Time management for sysadmins
+ - Book: Cooking for Geeks
+*** Product walkthroughs
+ - Squiz Matrix
+ - Funnelback
+*** News roundups
+*** Commentaries on other blog posts and news articles
+*** Interesting stories about your life (related to your theme)
+*** Interviews with people in your field
+*** Lists of things (Top 10 ways to ___, My 7 Favourite ___)
+*** Controversial / provocative posts
+ - There's nothing wrong with systemd
+*** Video or VLog posts
+*** Guest posts (let someone else do the writing)
+*** Multi-part series posts (cover a much larger topic)
+ - Redis
+ - SE Linux
+ - Mike's 4-bit rules
+ - Postgres
+*** Resources and links
+ - Public Matrix resources
+*** Case studies
+*** Answer a question
+*** Funny parody posts
+*** Cheat sheets
+*** How you solved a problem
+*** Hacks
+ - Maitrix rain
+ - Quil
+*** A problem that is currently stumping you
+ - Time management "Cycle"
+ - Focusing when there are constant distractions
+*** Things I'm learning
+ - HTTP headers
+ - 
+*** Predictions about the future
+*** Product comparisons
+*** Define something
+*** Toolsmithery
+ - Recording sysadmin sessions
