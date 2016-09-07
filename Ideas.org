@@ -1,5 +1,5 @@
 
-* non-technical blog details
+** non-technical blog details
 [2015-02-03 Tue 21:14] 
 I want to actually make a proper go of this new site -- it will serve
 to get things off my chest and out of my head, for sure, but it will
