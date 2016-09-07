@@ -1,0 +1,5 @@
+* Milosophical Me 
+
+This wiki has some notes about the site [[http://milosophical.me][milosophical.me]], plans and ideas.
+
+Also learning about Github's wiki and other dev tools.
