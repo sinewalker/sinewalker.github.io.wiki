@@ -1,0 +1,129 @@
+** Ye olde 2014 notes
+*** Progress so far
+[2014-10-29 Wed 22:26] 
+I have managed to set up Nikola and create a post using iPython
+notebook and Emacs org-mode as the input files(!)
+
+This is a major step forward, and the prime motivation to move away
+from WordPress and into the Static Blogging scene.
+
+I have this set up at home. I still need to document what I did (if I
+can still remember), and see if I can get my work laptop configured in
+a similar way.  Ideally I'd like to make a 'makefile' or a Fabric/doit
+and so on to kick-start a VirtualEnv with all the python parts
+necessary. I recall reading in the VirtualEnv manuals about a way to
+list the "requirements" or something, that can be used by pip to
+install all the python parts. I'd also need to do something like that
+for Nikola itself, and also the external orgmode setup for emacs.
+**** Basic setup notes
+***** Publishing to bitbucket
+
+Whatever static generator I use (Hyde/Pelican/something-else), The
+output will be static HTML/CSS/JS/images that can be hosted anywhere.
+
+For BitBucket, the [[http://pages.bitbucket.org/][Pages]] feature means I will have (at least) TWO
+repos:
+
+ - a private repo containing the unprocessed blog and whatever
+   scaffolding the generator requires (actual posts may be in another
+   private repo to keep orthogonal to the machinery?)
+ - the <username> repo (i.e. sinewalker) that is where the generated
+   output will be pushed (i.e. for sinewalker.bitbucket.org)
+
+The workflow then would be:
+
+ 1. Generate a post (in Org, say, or a direct Markdown file). If
+    using org-mode, use it's HTML publish to put the HTML into /posts
+ 2. run the generator (nikola build) -> the output goes to the 2nd repo
+ 3. cd output; hg commit -m "<post heading>" && hg push (this could be
+    placed into Nikola's DEPLOY variable for use via nikola deploy)
+    
+***** Publishing to github pages
+    Not sure how yet. There's a lot of info out there on how to do it,
+    as it's the most popular choice.  Basically it would work the same
+    as for bitbucket, only the deployment would be via git instead of
+    hg. The part I'm still confused about is branching and wot-not,
+    which has me confused. Probably it's only necessary if you're
+    doing a whole site out of a single repo on github?  I hope it's as
+    simple as: 
+
+        cd output; git ci -m "<post heading>" && git push
+
+***** Repositories and cloning:
+
+Requires more thought.  First stab - set up local repos as follows:
+
+ ~/blogs> hg clone ssh://hg@bitbucket.org/sinewalker/blog net
+ ~/blogs> cd net
+ ~/blogs/net> hg clone ssh://hg@bitbucket.org/sinewalker/sinewalker.bitbucket.org output
+
+There are now local copies of the two repos. When the static builder
+publishes, it goes to the output directory, from where it must be
+committed and then pushed to make it live at bitbucket.org
+(sinewalker.bitbucket.org)
+
+***** Python/Nikola environment
+I made a virtual environment on Tesla, and experimentally added
+packages in an ad-hoc manner. Fortunately this is fairly repeatable (I
+am told) because pip will list what I've installed, and so will
+nikola, so....
+
+ - notes/requirements.txt contains the python requirements for
+   building the blog successfully (as achieved on Tesla)
+ - notes/nikola-plugins.txt contains the nikola plugins needed for
+   building the blog successfully with ipython and emacs (as achieved
+   on Tesla).
+
+Next is to see if I can successfully set up a new environment (on
+Tesla or another machine, like milo (work laptop) and build the blog.
+
+***** org-mode tweaks
+[2014-11-06T21:54+1100] - I succeeded in building my blog on milo
+(work's laptop) tonight!
+
+It turns out that Emacs 24.4.1 is installed on Tesla (from the
+"editors" OBS repository), whereas milo has
+24.3.1.  Version 24.4 contains org-mode 8.3 built-in, which has the
+new publishing mechanism required by the nikola orgmode plugin. On
+24.3 (from openSUSE's main repository), org-mode 7.9 is included, so
+we must load a newer one.
+
+The nikola plugin comes with an init.el that has a (commented out)
+section to load a local org-mode. When emacs is started by the plugin,
+it is started from this custom init.el, not my personal one, so the
+existing org-mode 8.x installed by ELPA is not picked up.
+
+All I had to do was edit the supplied init.el to load org-mode from my
+ELPA directory:
+
+#+BEGIN_SRC emacs-lisp
+;; MJL20141106 - This assumes org-mode 8+ is installed as an ELPA package
+(let* ((org-lisp-dir (car (directory-files "~/.emacs.d/elpa" t "org-*"))))
+  (when (file-directory-p org-lisp-dir)
+    (add-to-list 'load-path org-lisp-dir)
+    (require 'org)))
+#+END_SRC
+
+I will need to consider how to merge this into the plugin when I
+bootstrap a fresh environment. Probably a .patch applied after
+installing the nikola plugins.
+
+***** Code highlighting
+The nikola orgmode plugin uses pygments to highlight code. This
+conflicts with htmlize. You can only use one, of course!
+
+I am still deciding which I like better.  You can switch by commenting
+in/out sections of the plugin's init.el (I should override in
+custom.el, but haven't yet).  Either where I load htmlize at the top,
+or where the plugin overrides the publishing function to use pygments
+and the bottom...
+**** Still to be figured out
+***** Mechanics [/]
+ - [ ] Bootstrapping the build system
+ - [ ] Hosting on github pages
+ - [ ] Publishing to github
+ - [ ] Hosting my DNS name and registering with ghp
+***** Bare minimum customisations [/]
+ - [ ] all the links for the zen-ipython theme
+ - [ ] yasnippet to add #BLOG_COMMENT blocks to new posts in org-mode
+ - [ ] an org-capture template for blogging thoughts
