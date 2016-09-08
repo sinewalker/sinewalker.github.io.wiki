@@ -1,5 +1,68 @@
+** Setting up Nikola environment
 
-* Progress so far
+ 1. Set up Python environment for host operating system [[https://getnikola.com/getting-started.html][as described on the Nikola web site]]
+ 2. Clone the repository
+ 3. Switch to the =src= branch
+
+You should now be able to build
+
+*** openSUSE Leap
+
+The Linux instructions differ slightly for openSUSE. This is what I do for my [[https://github.com/sinewalker/hax-vm][hacking vargant box]].
+
+First, the install required OS packages for Python 3 development:
+
+#+BEGIN_SRC shell
+#Python3 development
+sudo zypper install -y \
+  pattern:devel_python3 \
+  python3-virtualenv \
+  python-devel \
+  pychecker
+
+#system-wide pip3
+sudo zypper install -y python3-pip
+sudo pip3 install --upgrade pip
+
+#optional documentation
+sudo zypper install -y python3-virtualenv-doc
+#+END_SRC
+
+Now install XML/XSLT and zlib development packages; DBM, LXML and Pillow:
+
+#+BEGIN_SRC shell
+sudo zypper install -y \
+  libxml2-devel  libxslt-devel  zlib-devel \
+  python3-dbm    python3-lxml   python3-Pillow
+#+END_SRC
+
+(Optional, I think): Install NodeJS stuff:
+
+#+BEGIN_SRC shell
+sudo zypper install -y \
+  nodejs  npm  perl-JavaScript-Minifier-XS
+#+END_SRC
+
+Now I can install Nikola as documented.  I like to put Python VirtualEnv's into =~/lib/=, so I do this:
+
+#+BEGIN_SRC shell
+cd ${HOME}
+mkdir -p lib/nikola
+pushd lib
+virtualenv nikola
+source nikola/bin/activate
+pip install --upgrade pip
+pip install --upgrade "Nikola[extras]"
+deactivate
+popd
+#+END_SRC
+
+(this =virtualenv= setup is much simpler with [[https://github.com/sinewalker/dotfiles/blob/master/source/50_python.sh][my python virtualenv wrapper]] from my dotfiles).
+
+----
+
+** Ye olde 2014 notes
+*** Progress so far
 [2014-10-29 Wed 22:26] 
 I have managed to set up Nikola and create a post using iPython
 notebook and Emacs org-mode as the input files(!)
@@ -15,8 +78,8 @@ necessary. I recall reading in the VirtualEnv manuals about a way to
 list the "requirements" or something, that can be used by pip to
 install all the python parts. I'd also need to do something like that
 for Nikola itself, and also the external orgmode setup for emacs.
-** Basic setup notes
-*** Publishing to bitbucket
+**** Basic setup notes
+***** Publishing to bitbucket
 
 Whatever static generator I use (Hyde/Pelican/something-else), The
 output will be static HTML/CSS/JS/images that can be hosted anywhere.
@@ -38,7 +101,7 @@ The workflow then would be:
  3. cd output; hg commit -m "<post heading>" && hg push (this could be
     placed into Nikola's DEPLOY variable for use via nikola deploy)
     
-*** Publishing to github pages
+***** Publishing to github pages
     Not sure how yet. There's a lot of info out there on how to do it,
     as it's the most popular choice.  Basically it would work the same
     as for bitbucket, only the deployment would be via git instead of
@@ -49,7 +112,7 @@ The workflow then would be:
 
         cd output; git ci -m "<post heading>" && git push
 
-*** Repositories and cloning:
+***** Repositories and cloning:
 
 Requires more thought.  First stab - set up local repos as follows:
 
@@ -62,7 +125,7 @@ publishes, it goes to the output directory, from where it must be
 committed and then pushed to make it live at bitbucket.org
 (sinewalker.bitbucket.org)
 
-*** Python/Nikola environment
+***** Python/Nikola environment
 I made a virtual environment on Tesla, and experimentally added
 packages in an ad-hoc manner. Fortunately this is fairly repeatable (I
 am told) because pip will list what I've installed, and so will
@@ -77,7 +140,7 @@ nikola, so....
 Next is to see if I can successfully set up a new environment (on
 Tesla or another machine, like milo (work laptop) and build the blog.
 
-*** org-mode tweaks
+***** org-mode tweaks
 [2014-11-06T21:54+1100] - I succeeded in building my blog on milo
 (work's laptop) tonight!
 
@@ -108,7 +171,7 @@ I will need to consider how to merge this into the plugin when I
 bootstrap a fresh environment. Probably a .patch applied after
 installing the nikola plugins.
 
-*** Code highlighting
+***** Code highlighting
 The nikola orgmode plugin uses pygments to highlight code. This
 conflicts with htmlize. You can only use one, of course!
 
@@ -117,13 +180,13 @@ in/out sections of the plugin's init.el (I should override in
 custom.el, but haven't yet).  Either where I load htmlize at the top,
 or where the plugin overrides the publishing function to use pygments
 and the bottom...
-** Still to be figured out
-*** Mechanics [/]
+**** Still to be figured out
+***** Mechanics [/]
  - [ ] Bootstrapping the build system
  - [ ] Hosting on github pages
  - [ ] Publishing to github
  - [ ] Hosting my DNS name and registering with ghp
-*** Bare minimum customisations [/]
+***** Bare minimum customisations [/]
  - [ ] all the links for the zen-ipython theme
  - [ ] yasnippet to add #BLOG_COMMENT blocks to new posts in org-mode
  - [ ] an org-capture template for blogging thoughts
