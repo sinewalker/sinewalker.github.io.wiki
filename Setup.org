@@ -222,7 +222,8 @@ SEARCH_FORM = """
 """ % SITE_URL
 BODY_END = #google analytics snippet
 #+END_SRC
-
+**** Plugins
+None at present
 **** Branches
 ***** master
 This is the site served by GitHub Pages.  It should not be manually edited because the whole content is replaced when deploying with =github_deploy=.
