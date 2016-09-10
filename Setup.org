@@ -8,9 +8,9 @@ You should now be able to build
 
 *** openSUSE Leap
 
-The Linux instructions differ slightly for openSUSE. This is what I do for my [[https://github.com/sinewalker/hax-vm][hacking vargant box]].
+The Linux instructions differ slightly for openSUSE. This is what I do to install Python3 in my [[https://github.com/sinewalker/hax-vm][hacking vargant box]].
 
-First, the install required OS packages for Python 3 development:
+First, the install required OS packages for Python 3 development (I believe only =pattern:devel_python3= and =python3-virtualenv= are required for Nikola):
 
 #+BEGIN_SRC shell
 #Python3 development
