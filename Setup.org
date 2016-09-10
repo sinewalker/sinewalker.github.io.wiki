@@ -163,10 +163,10 @@ Here I describe how I've set up Nikola's =conf.py= for my /milosophical.me/ site
 `-- tags
 #+END_SRC
 
-Note:- Between 2014 and 2016 I have just placed Nikola posts into `/blog/` directly.  I will move them, but this means they will need Nikola REDIRECTS entries to prevent stale links.  Oh well.
+Note:- Between 2014 and 2016 I have just placed Nikola posts into =/blog/= directly.  I will move them, but this means they will need Nikola REDIRECTS entries to prevent stale links.  Oh well.
 **** Parameters
-Here are all the Nikola parameters in `conf.py` that I've changed, with the gist of their values, if not their full values.
-I think there may be some worth in implementing something like `spacemacs/ediff-dotfile-and-template`.
+Here are all the Nikola parameters in =conf.py= that I've changed, with the gist of their values, if not their full values.
+I think there may be some worth in implementing something like =spacemacs/ediff-dotfile-and-template=.
 #+BEGIN_SRC python
 BLOG_AUTHOR = "Michael Lockhart"  # (translatable)
 BLOG_TITLE = "Milosophical Me"  # (translatable)
@@ -225,20 +225,20 @@ BODY_END = #google analytics snippet
 
 **** Branches
 ***** master
-This is the site served by GitHub Pages.  It should not be manually edited because the whole content is replaced when deploying with `github_deploy`.
+This is the site served by GitHub Pages.  It should not be manually edited because the whole content is replaced when deploying with =github_deploy=.
 ***** src
-The source for the site.  All resources necessary to generate the site should be in this branch, either under Nikola control, or in the `/files/` folder to be copied in by Nikola.
+The source for the site.  All resources necessary to generate the site should be in this branch, either under Nikola control, or in the =/files/= folder to be copied in by Nikola.
 *Experiments and new features should be branched from here and then merged back*.
 ***** hax
 A bunch of off-shoots and forgotten ideas.  This is a place to stash things.
 **** Deploying
- - `nikola build` or `nikola auto` to build the site.  Output goes into `/output/`.
- - `nikola github_deploy` will do these steps automatically
-   - commit to `src`, push to `origin`
-   - switch to `master`
-   - copy `/output/` into the base directory
-   - commit to `master`
-   - push to `origin` (this makes the changes live)
-   - switch back to `src` branch
+ - =nikola build= or =nikola auto= to build the site.  Output goes into =/output/=.
+ - =nikola github_deploy= will do these steps automatically
+   - commit to =src=, push to =origin=
+   - switch to =master=
+   - copy =/output/= into the base directory
+   - commit to =master=
+   - push to =origin= (this makes the changes live)
+   - switch back to =src= branch
 *** Sections
 TODO: I need to think about information architecture (Issue #7)
