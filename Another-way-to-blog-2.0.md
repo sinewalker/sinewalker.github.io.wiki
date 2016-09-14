@@ -3,7 +3,7 @@
 I recently decided to remove the comments integration to Google+ on [milosophical.me/blog](http://milosophical.me/blog) because:
 
  * [4-bit](http://milosophical.me/tags/4-bit-rules.html) [Rule 5](http://milosophical.me/blog/2015/4-bit-rules-of-computing-part-2.html) -- social system comments are more trouble than good, in general
- * The interraction to Google+ doubles the page load times and adds a large amount (I didn't measure it, but about 1MB) to the page bandwidth needs
+ * The interraction to Google+ doubles the page load times and adds a large amount (I didn't record my meausurment of it, but I recall it was about 1MB) to the page bandwidth needs
  * No-one comments on my blog anyway, or if they do/did I lost those
  * I think the 2nd-last point may be because Google+ is kind of an abandoned backwater, at least for the crowd who may be reading my blog and also be motivated enough to comment.
 
@@ -25,6 +25,7 @@ But things I dislike are:
 
  * No custom DNS.  These posts are at https://gist.github.com/«ghusername»
  * Each post is a gist: it's its own git repository. So to clone them all somewhere... you'd have to use [a script to clone all your gists](https://gist.github.com/jpmens/1780810) and then maintain each local?
+ * You can't theme it or change the interface: these are entirely up to GitHub (plus any UserStyles a visitor may apply, like my own favourite: [GitHub Dark](https://userstyles.org/styles/37035/github-dark)
 
 So basically: the posts would be at the mercy of GitHub's fortunes.  This is no different to, say, blogging at blogger.com or wordpress.com, or microblogging with Twitter, Google+, or even Facebook.  
 
