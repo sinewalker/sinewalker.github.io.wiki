@@ -14,6 +14,7 @@ The things I Like about jallspaw's use of Gists as a blog are:
 
  * It's simple and direct to edit online in a browser
  * Gists don't get mangled by some blog presentation layer, unlike Wordpress or Blogger etc.
+ * Posts can be written in whichever markup is suitable for *that* post: Markdown, Org, reStructuredText, AsciiDoc...
  * You can embed code within a post and it will be marked up with GitHub's CSH engine
  * You can view the revision history and post's source right away with GitHub's interface
  * You can comment on the posts directly with your GitHub account
@@ -34,4 +35,4 @@ When I built this GitHub Pages-hosted site with it's own domain name, I did so b
 Balance?
 ----
 
-Maybe I *will* blog this way, for some things? Or maybe I'll replace my Google+ microblogging with this instead? Actually that idea appeals the most.  Why not both? I already do that.... hmm.
+Maybe I *will* blog this way, for some things? Or maybe I'll replace my Google+ microblogging with this instead? Actually *that* idea appeals the most.  Why not both GHP/milosophical.me *and* gists? I already do that with G+... hmm.
