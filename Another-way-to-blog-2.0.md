@@ -35,3 +35,5 @@ Balance?
 ----
 
 Maybe I *will* blog this way, for some things? Or maybe I'll replace my Google+ microblogging with this instead? Actually *that* idea appeals the most.  Why not both GHP/milosophical.me *and* gists? I already do that with G+... hmm.
+
+At work we have a private Git*Lab*.  It has gists too.  This might be the solution I've been looking for to have an internal blog at work.
