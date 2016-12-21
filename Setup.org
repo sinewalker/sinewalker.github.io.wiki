@@ -233,11 +233,11 @@ The source for the site.  All resources necessary to generate the site should be
 ***** hax
 A bunch of off-shoots and forgotten ideas.  This is a place to stash things.
 **** Deploying
- - =nikola build= or =nikola auto= to build the site.  Output goes into =/output/=.
+ - =nikola build= or =nikola auto= to build the site.  Output goes into =output/=.
  - =nikola github_deploy= will do these steps automatically
    - commit to =src=, push to =origin=
    - switch to =master=
-   - copy =/output/= into the base directory
+   - copy =output/= into the base directory
    - commit to =master=
    - push to =origin= (this makes the changes live)
    - switch back to =src= branch
