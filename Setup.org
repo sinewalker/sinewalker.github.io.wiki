@@ -79,7 +79,7 @@ nikola github_deploy
 deactivate
 #+END_SRC shell
 
-All the branching is taken care of by Nikola's machinery.  You should ensure you're on the right branch thouh
+All the branching is taken care of by Nikola's machinery.  You should ensure you're on the right branch though (the =src= branch).
 
 *** Nikola setup
 
