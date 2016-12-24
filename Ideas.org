@@ -63,27 +63,44 @@ Here are some ideas to help you select a theme:
 
 these are theme ideas, not title ideas
 
-   Tao of sysadmin
+    1. CodeClub
 
-   Zen and the art of web administration
+       In 2016 I started running a club though the boys' primary school, in T's class. It deserves to be a topic
 
-   Technical toolsmithery
+    2. Geek Dad
 
-   software craftmanship
+       It's been done, but not, I think, my way, which is to introduce my kids to coding and hacking in general
 
-   chronicaling my deeper learning of web administration
+    3. Technical toolsmithery
 
-     - html/css/js/php
-     - network protocols
-     - linux (RHEL)
-     - tools (firefox,emacs,scripting languages, puppet, redis, memcache)
-     - products (matrix,funnelback,sugar?)
-     - methods (more agile CM, IM, problem management)
+    4. software craftmanship
 
-   I think I should keep Zen/Tao out of it.  I'm not a Bhudist, I'm
-   anti-religious.  Confucianism may inform some of my philosophy
-   (through matrial arts) but so does Stoicism, and neither should
-   have a central theme in my online logging.
+    5. Hacking projects
+
+    6. Workshop projects ("handyman" things)
+
+    7. Journalling my deeper learning of web administration
+
+       - html/css/js/php
+       - network protocols
+       - linux (RHEL)
+       - tools (firefox,emacs,scripting languages, puppet, redis, memcache)
+       - products (matrix,funnelback,sugar?)
+       - methods (more agile CM, IM, problem management)
+
+    8. Real Life hacks
+
+       - LifeRPG (self help/improvement through gamification based on Role Play)
+       - meditation and meditations
+       - fitness / weight controal
+       - time management
+
+    9. Tao of sysadmin
+
+    10. Zen and the art of web administration
+
+        I think I should keep Zen/Tao out of it. I'm not a Bhudist, I'm anti-religious. Confucianism may inform some of my philosophy (through matrial arts) but so does Stoicism, and neither should have a central theme in my online logging.
+
 
  
 ** Blog post ideas
