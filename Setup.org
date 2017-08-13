@@ -4,7 +4,7 @@
  2. Clone the repository
  3. Switch to the =src= branch: =git checkout src=
 
-You should now be able to build
+You should now be able to build.  A few weird things I've encountered and [blogged about](http://milosophical.me/tags/meta.html).
 
 *** openSUSE Leap
 
