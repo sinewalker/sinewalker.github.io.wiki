@@ -13,6 +13,69 @@ deactivate
 
 All the branching is taken care of by Nikola's machinery.  You should ensure you're on the right branch though (the =src= branch).
 
+**** Writing a new post
+
+Here's an example of creating a new post so that its placed in the right directory according to the creation date, and has a suitable slugname. In this case I chose the markdown format:
+
+#+BEGIN_SRC shell
+activate nikola
+nikola new_post -d -f markdown
+Creating New Post
+-----------------
+
+Title: slugname
+Scanning posts..........done!
+[2017-08-13T02:50:06Z] INFO: new_post: Your post's text is at: posts/2017/slugname.md
+#+END_SRC shell
+
+Then you can now edit =posts/2017/slugname.md= and fix up the metadata at the top:
+
+#+BEGIN_SRC markdown
+<!-- 
+.. title: slugname
+.. slug: slugname
+.. date: 2017-08-13 12:50:06 UTC+10:00
+.. tags: 
+.. category: 
+.. link: 
+.. description: 
+.. type: text
+-->
+#+END_SRC
+
+By all means, give it a more descriptive =title= but leave the =slug= as-is.
+
+***** Post structure
+
+I like to have a "teaser" paragraph: it makes the main blog pages neater, and the Atom/RSS feeds shorter:
+
+#+BEGIN_SRC markdown
+...
+.. link: 
+.. description: 
+.. type: text
+-->
+
+Here's a post about something I've wanted to meantion or write about for a while.
+
+<!-- TEASER_END -->
+----
+
+More words.  Always put a horizontal rule after the TEASER: it makes finding where you've already read up to much easier.
+#+END_SRC markdown
+
+**** Deploying
+ - =nikola build= or =nikola auto= to build the site.  Output goes into =output/=.
+ - =nikola github_deploy= will do these steps automatically
+   - commit to =src=, push to =origin=
+   - switch to =master=
+   - copy =output/= into the base directory
+   - commit to =master=
+   - push to =origin= (this makes the changes live)
+   - switch back to =src= branch
+
+
+
 *** Nikola setup
 
 Here I describe how I've set up Nikola's =conf.py= for my /milosophical.me/ site.
@@ -156,21 +219,4 @@ BODY_END = #google analytics snippet
 #+END_SRC
 **** Plugins
 None at present
-**** Branches
-***** master
-This is the site served by GitHub Pages.  It should not be manually edited because the whole content is replaced when deploying with =github_deploy=.
-***** src
-The source for the site.  All resources necessary to generate the site should be in this branch, either under Nikola control, or in the =/files/= folder to be copied in by Nikola.
-*Experiments and new features should be branched from here and then merged back*.
-***** hax
-A bunch of off-shoots and forgotten ideas.  This is a place to stash things.
-**** Deploying
- - =nikola build= or =nikola auto= to build the site.  Output goes into =output/=.
- - =nikola github_deploy= will do these steps automatically
-   - commit to =src=, push to =origin=
-   - switch to =master=
-   - copy =output/= into the base directory
-   - commit to =master=
-   - push to =origin= (this makes the changes live)
-   - switch back to =src= branch
 
