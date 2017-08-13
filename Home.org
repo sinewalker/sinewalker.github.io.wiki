@@ -5,3 +5,10 @@ This wiki has some notes about the site [[http://milosophical.me][milosophical.m
 Also learning about Github's wiki and other dev tools.
 
 The site is hosted on [[https://pages.github.com/][Github Pages]], and this repo is how it is deployed.  You may view it via my domain name, or by going to the raw github URL [[http://sinewalker.github.io][sinewalker.github.io]], which will redirect because of the CNAME file.
+
+The most useful pages in this wiki are:
+
+ - [[https://github.com/sinewalker/sinewalker.github.io/wiki/Setup][Setup]] How to set up the blogging environment on a computer
+ - [[https://github.com/sinewalker/sinewalker.github.io/wiki/Nikola][Nikola]] How Nikola is configured for this site, and how to use it to write posts
+ - [[https://github.com/sinewalker/sinewalker.github.io/wiki/Information-Architecture][Information Architecture]] Desribe's the site's web structure
+ - [[https://github.com/sinewalker/sinewalker.github.io/wiki/Ideas][Ideas]] for things I want to write about
