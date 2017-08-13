@@ -65,3 +65,13 @@ activate nikola
 pip install --upgrade "Nikola[extras]"
 deactivate
 #+END_SRC
+
+
+*** Repository Branches
+**** master
+This is the site served by GitHub Pages.  It should not be manually edited because the whole content is replaced when deploying with =github_deploy=.
+**** src
+The source for the site.  All resources necessary to generate the site should be in this branch, either under Nikola control, or in the =/files/= folder to be copied in by Nikola.
+*Experiments and new features should be branched from here and then merged back*.
+**** hax
+A bunch of off-shoots and forgotten ideas.  This is a place to stash things.
