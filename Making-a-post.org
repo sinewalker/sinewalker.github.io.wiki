@@ -1,0 +1,7 @@
+1. activate the Nikola python venv
+1. =nikola new_post -d -f markdown=
+1. for the Title, use the name you want as the "slug" (the last part of the URL)
+
+I usually use the markdown format, since that is also what I use day-to-day at work, plus it has the handy feature of failing back to HTML.  I've occasionally used IPython Notebook, but more for playing with it at this stage -- I'm sure I'll use it more often when I need its power. Restructured Text looks good, but I don't know it.
+
+I'd like to use Org.  I haven't figured out a way to make it install and work stably on any computer yet.
