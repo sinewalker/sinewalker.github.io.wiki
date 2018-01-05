@@ -17,8 +17,7 @@ First, install the required OS packages for Python 3 development (I believe only
 sudo zypper install -y \
   pattern:devel_python3 \
   python3-virtualenv \
-  python-devel \
-  pychecker
+  python-devel
 
 #system-wide pip3
 sudo zypper install -y python3-pip
