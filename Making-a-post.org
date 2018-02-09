@@ -8,7 +8,7 @@
 
 I usually use the markdown format, since that is also what I use day-to-day at work, plus it has the handy feature of failing back to HTML.  I've occasionally used Jupyter (ne IPython) Notebook.
 
-**Note**:- in order for the page title to be rendered correctly in the blog summary page, the Notebook metadata need to be in a separate file rather than included in the Notebook's own metadata block.  So if making a Notebook post, do this for step 2:
+*Note*:- in order for the page title to be rendered correctly in the blog summary page, the Notebook metadata need to be in a separate file rather than included in the Notebook's own metadata block.  So if making a Notebook post, do this for step 2:
 
 =nikola new_post -d -2 -f ipynb=
 
