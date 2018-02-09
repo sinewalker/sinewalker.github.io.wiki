@@ -6,9 +6,13 @@
 1. =nikola github_deploy -m= '/subject of the post/'
 1. deactivate the python venv
 
-I usually use the markdown format, since that is also what I use day-to-day at work, plus it has the handy feature of failing back to HTML.  I've occasionally used IPython Notebook, but more for playing with it at this stage -- I'm sure I'll use it more often when I need its power. Restructured Text looks good, but I don't know it.
+I usually use the markdown format, since that is also what I use day-to-day at work, plus it has the handy feature of failing back to HTML.  I've occasionally used Jupyter (ne IPython) Notebook.
 
-I'd like to use Org.  I haven't figured out a way to make it install and work stably on any computer yet.
+**Note**:- in order for the page title to be rendered correctly in the blog summary page, the Notebook metadata need to be in a separate file rather than included in the Notebook's own metadata block.  So if making a Notebook post, do this for step 2:
+
+=nikola new_post -d -2 -f ipynb=
+
+Rest format looks good, but I don't know it. I'd like to use Org.  I haven't figured out a way to make it install and work stably on any computer yet.
 
 For Tags/Metadata:  you can review the files in =/tags/=.  Nikola will error out if you pick a tag that's the same except for capitalisation.
 
