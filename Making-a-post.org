@@ -12,6 +12,8 @@ I usually use the markdown format, since that is also what I use day-to-day at w
 
 =nikola new_post -d -2 -f ipynb=
 
+and then edit the =.meta= file to update metadata, rather than use the metadata editor within Jupyter.
+
 Rest format looks good, but I don't know it. I'd like to use Org.  I haven't figured out a way to make it install and work stably on any computer yet.
 
 For Tags/Metadata:  you can review the files in =/tags/=.  Nikola will error out if you pick a tag that's the same except for capitalisation.
