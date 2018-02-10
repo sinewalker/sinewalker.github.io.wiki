@@ -16,4 +16,4 @@ sudo ln -s /Users/mjl/hax/net/blog/milosophical.me/pixels /pixels
 
 Now, doing `nikola serve` I can view a page and the images will load.
 
-I tried removing /pixels again to confirm the error message -- it still works.  I don't understand.
+I tried removing `/pixels` again to confirm the error message -- it still works.  I don't understand.
