@@ -37,4 +37,4 @@ For lists, or reference material
 
 More personal events I've wanted to write publicly about, and other "opinion" pieces.  This one's the most loosely classified and should be where posts go if they aren't obviously belonging in one of the other categories. It's for what most people would think of as a blog.
 
-This is implemented as entries in the `CATEGORY_DESTPATH_NAMES`, `CATEGORY_TITLES`, and `CATEGORY_DESCRIPTIONS` in `conf.py`.
+This is implemented as entries in the `CATEGORY_DESTPATH_NAMES`, `CATEGORY_TITLES`, and `CATEGORY_DESCRIPTIONS` in [conf.py](https://github.com/sinewalker/sinewalker.github.io/blob/src/conf.py).
